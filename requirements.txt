@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+sentence-transformers
+numpy
+pandas
+scikit-learn
+openpyxl
+streamlit
